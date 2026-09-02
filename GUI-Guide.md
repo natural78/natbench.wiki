@@ -2,6 +2,8 @@
 
 Launch with `natbench-gui` or the pre-built binary.
 
+![NatBench GUI](https://raw.githubusercontent.com/natural78/natbench/master/assets/screenshots/gui-main.png)
+
 ## Layout
 
 ```

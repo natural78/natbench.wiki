@@ -15,6 +15,12 @@
 | [FAQ](FAQ) | Common questions & troubleshooting |
 | [Changelog](Changelog) | Version history |
 
+## Screenshots
+
+![CLI Demo](https://raw.githubusercontent.com/natural78/natbench/master/assets/screenshots/cli-demo.png)
+
+![GUI Main Window](https://raw.githubusercontent.com/natural78/natbench/master/assets/screenshots/gui-main.png)
+
 ## What is NatBench?
 
 NatBench tests your DNS resolvers across four protocols (UDP, TCP, DoT, DoH) and ranks them by a composite score that weighs speed, reliability, consistency and security features (DNSSEC, malware blocking, ad blocking).

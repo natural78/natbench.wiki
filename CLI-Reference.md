@@ -1,5 +1,7 @@
 # CLI Reference
 
+![NatBench CLI](https://raw.githubusercontent.com/natural78/natbench/master/assets/screenshots/cli-demo.png)
+
 ## Synopsis
 
 ```
